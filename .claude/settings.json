@@ -16,7 +16,7 @@
     ],
     "PreToolUse": [
       {
-        "matcher": "WebFetch|WebSearch|mcp__.*(fetch|scrape|search|browse|navigate).*",
+        "matcher": "WebFetch|WebSearch|Bash|mcp__.*(fetch|scrape|search|browse|navigate).*",
         "hooks": [ { "type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/official_only.py\"" } ]
       }
     ],

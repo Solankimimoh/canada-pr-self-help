@@ -5,7 +5,7 @@ root = os.environ.get("CLAUDE_PROJECT_DIR", ".")
 status = os.path.join(root, "my-case", "01-case-file", "status.md")
 print("Canada PR Self-Help: follow CLAUDE.md. Always-shown notice on every reply.")
 if not os.path.exists(status):
-    print("No my-case/ folder yet. Start with /pr-start.")
+    print("No my-case/ folder yet. If the person asks a question, answer it first (CLAUDE.md), then offer /pr-start.")
 else:
     text = open(status, encoding="utf-8").read()
     print("Current case status (from my-case/01-case-file/status.md):")

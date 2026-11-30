@@ -3,7 +3,7 @@
 ## 1. First time
 1. Open this folder in the Claude desktop app → **Code** tab.
 2. Type `/pr-start`. Your private `my-case/` folder is created from `templates/my-case/`.
-3. Type `/pr-profile` and answer the questions (click options; choose "explain please" any time).
+3. Type `/pr-profile` and answer the questions. Part A is the official CRS calculator's own questions, in its order and wording; Part B is what the programs need beyond that (click options; choose "explain please" any time).
 4. Run the official **Come to Canada** tool and **CRS calculator** yourself with the same answers (links are shown). Type back your score.
 5. Choose your path. Its official pages are saved in `my-case/01-case-file/path-map.md`, so they are never searched again.
 
@@ -16,6 +16,7 @@
 - `/pr-next` — next 3 tasks and deadlines (no web reads, cheap).
 - `/pr-ask` — any question, answered from official pages with quotes.
 - `/pr-weekly` — once a week: what changed and whether it affects you.
+- `/pr-review` — before you submit your Express Entry profile, and again after an invitation (ITA) before the e-APR.
 
 ## 4. Google Drive (optional)
 Prefer Drive? Move `my-case/` into your Google Drive for desktop folder and keep a shortcut here. Keep the Drive folder **private** (share only with your spouse/partner, never "anyone with the link").

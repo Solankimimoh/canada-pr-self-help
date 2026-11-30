@@ -1,4 +1,15 @@
 # Changelog
+## 1.1.0-beta — 2026-11-30
+- Path maps: all 34 links opened live; 9 moved pages updated (site now uses `who-can-apply/`), wrong CRS criteria link fixed, dead reference-letter link removed. Added pages for safety rules (misrepresentation, maintained status, restore status, inadmissibility, certified translator, representatives), CRS high-wage occupations (change of 2026-11-03), job offers, category-based rounds, e-APR, after-apply, medical exam.
+- Profile questions now copy the official CRS calculator (same order, wording and choices) + Part B for program facts (Quebec, status, refusals, jobs, funds, police-certificate countries).
+- New `/pr-review`: full review before profile or e-APR submission.
+- Strict mode: blocks MCP web tools with no official URL and shell commands with non-official URLs (was a confirmed gap).
+- Answer-first: a question in the first message is answered before setup.
+- Rule 10: case facts never go to Claude memory or outside `my-case/`.
+- Official-page finder now uses Sonnet (quote accuracy).
+- Tests: isolated runner `tests/run-tests.sh`, fictional `tests/sample-case/`, new clients 8 (spouse) and 9 (end-to-end).
+- `.gitignore`: `/my-case/` anchored so `templates/my-case/` is tracked; `tests/runs/` ignored.
+
 ## 1.0.0-beta — 2026-11-30
 - First version: CLAUDE.md core rules, 7 helpers + Step guide, 7 commands, strict-mode hooks, path maps for CEC/FSW/FST, case folder template, 7 test clients.
 - Based on draft rules tested on 5 fictional clients (88%, see tests/RESULTS.md) with fixes for status gaps, honest disclosure, page map and short answers.

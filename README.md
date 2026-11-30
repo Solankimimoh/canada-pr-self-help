@@ -41,6 +41,7 @@ Your private case lives in **`my-case/`**, which is in `.gitignore` and is **nev
 | `/pr-profile` | Profile questions → possible paths → choose your path |
 | `/pr-documents` | Your document list (case board) |
 | `/pr-check` | Full check of one document |
+| `/pr-review` | Full review before you submit your profile or e-APR (after an invitation) |
 | `/pr-ask` | Ask anything — answered from official pages only |
 | `/pr-next` | Where you are + your next 3 tasks |
 | `/pr-weekly` | Weekly rule-change check |
@@ -49,7 +50,7 @@ Your private case lives in **`my-case/`**, which is in `.gitignore` and is **nev
 Step guide (main chat) · Profile and path finder · Official-page finder · Document sorter · Checklist checker · Letter template helper · Consistency checker · Final checker.
 
 ## Strict mode (safety hooks)
-- Web reads are allowed only on `canada.ca` / `gc.ca`.
+- Web reads are allowed only on `canada.ca` / `gc.ca` (WebFetch, WebSearch, browser/MCP tools, and URLs in shell commands).
 - Every reply must show the notice; rule answers must show an official link (or say the page couldn't be opened).
 - At session start you see your case status and a reminder if the weekly check is due.
 
@@ -59,7 +60,7 @@ Step guide (main chat) · Profile and path finder · Official-page finder · Doc
 - Start a new chat for each stage — your case files keep the memory.
 
 ## Status and testing
-Beta. See [tests/](tests/) and [tests/RESULTS.md](tests/RESULTS.md). Not ready for real cases until it passes the release gate.
+Beta. Run `tests/run-tests.sh` (each test uses a throwaway copy — your `my-case/` is never touched). See [tests/HOW-TO-TEST.md](tests/HOW-TO-TEST.md) and [tests/RESULTS.md](tests/RESULTS.md). Not ready for real cases until it passes the release gate.
 
 ## Docs
 [User guide](docs/GUIDE.md) · [Important notes](docs/IMPORTANT-NOTES.md) · [Safety & privacy](docs/SAFETY-AND-PRIVACY.md) · [Disclaimer](DISCLAIMER.md) · [Maintenance](MAINTENANCE.md) · [Changelog](CHANGELOG.md) · [Project context](docs/PROJECT-CONTEXT.md)
