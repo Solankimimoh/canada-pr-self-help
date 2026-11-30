@@ -1,0 +1,17 @@
+# Common pages (all Express Entry programs)
+- How Express Entry works / Come to Canada tool: https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/works.html
+- CRS calculator (official tool): https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score.html
+- CRS criteria (points): https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/criteria-comprehensive-ranking-system.html (verify)
+- Rounds of invitations (official draw results): https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations.html (verify)
+- Documents overview: https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents.html (verify)
+- Proof of work experience (reference letter): https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/proof-work-experience.html (verify)
+- Language tests and minimum levels: https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-requirements/language-testing.html (verify)
+- Education credential assessment (ECA): https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/education-assessed.html (verify)
+- Police certificates: https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/police-certificates.html (verify)
+- Completeness check rules (mandatory documents, police certificates, translations): https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/permanent-residence/express-entry/applications-received-on-after-january-1-2016-completeness-check.html
+- Fees: https://ircc.canada.ca/english/information/fees/fees.asp
+- IRCC notices (rule changes): https://www.canada.ca/en/immigration-refugees-citizenship/news/notices.html
+- Program delivery updates: https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/updates.html (verify)
+- Sign up for official updates / RSS: https://www.canada.ca/en/immigration-refugees-citizenship/news/updates.html
+- Fraud and scams: https://www.canada.ca/en/immigration-refugees-citizenship/services/protect-fraud.html (verify)
+- NOC (occupations, TEER): https://noc.esdc.gc.ca

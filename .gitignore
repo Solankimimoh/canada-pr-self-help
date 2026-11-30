@@ -1,0 +1,12 @@
+# Your private case — NEVER commit
+/my-case/
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.docx
+.env
+.env.*
+.claude/settings.local.json
+.DS_Store

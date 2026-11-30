@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:canada.ca)",
+      "WebFetch(domain:*.canada.ca)",
+      "WebFetch(domain:*.gc.ca)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)"
+    ]
+  },
+  "hooks": {
+    "SessionStart": [
+      { "hooks": [ { "type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/session_start.py\"" } ] }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "WebFetch|WebSearch|mcp__.*(fetch|scrape|search|browse|navigate).*",
+        "hooks": [ { "type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/official_only.py\"" } ]
+      }
+    ],
+    "Stop": [
+      { "hooks": [ { "type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/answer_check.py\"" } ] }
+    ]
+  }
+}

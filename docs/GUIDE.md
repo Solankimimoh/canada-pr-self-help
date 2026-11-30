@@ -1,0 +1,25 @@
+# User guide
+
+## 1. First time
+1. Open this folder in the Claude desktop app → **Code** tab.
+2. Type `/pr-start`. Your private `my-case/` folder is created from `templates/my-case/`.
+3. Type `/pr-profile` and answer the questions (click options; choose "explain please" any time).
+4. Run the official **Come to Canada** tool and **CRS calculator** yourself with the same answers (links are shown). Type back your score.
+5. Choose your path. Its official pages are saved in `my-case/01-case-file/path-map.md`, so they are never searched again.
+
+## 2. Documents
+- `/pr-documents` builds your case board (`my-case/01-case-file/documents.md`).
+- Drop files in `my-case/00-inbox/` in any order. Then `/pr-check`.
+- Verdicts: ✅ READY · 🔧 NEEDS FIX · 🛑 SEE A PROFESSIONAL.
+
+## 3. Every day / week
+- `/pr-next` — next 3 tasks and deadlines (no web reads, cheap).
+- `/pr-ask` — any question, answered from official pages with quotes.
+- `/pr-weekly` — once a week: what changed and whether it affects you.
+
+## 4. Google Drive (optional)
+Prefer Drive? Move `my-case/` into your Google Drive for desktop folder and keep a shortcut here. Keep the Drive folder **private** (share only with your spouse/partner, never "anyone with the link").
+
+## 5. Folder structure
+`00-inbox` · `01-case-file` (status, profile, path map, source ledger, case board, FAQ, notes) · `02-identity-civil` · `03-language` · `04-education` · `05-work` · `06-status-in-canada` · `07-police-medical` · `08-forms-letters` · `09-submitted-ircc-mail` · `99-archive`
+File names: `PA_` principal applicant, `SP_` spouse/partner, e.g. `PA_Passport_2026-11.pdf`.
