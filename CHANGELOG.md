@@ -8,6 +8,7 @@
 - Rule 10: case facts never go to Claude memory or outside `my-case/`.
 - Official-page finder now uses Sonnet (quote accuracy).
 - Tests: isolated runner `tests/run-tests.sh`, fictional `tests/sample-case/`, new clients 8 (spouse) and 9 (end-to-end).
+- After the first test run: always point to the official CRS calculator; reference-letter contents from the completeness check page; confirm facts from pasted text too; new pages only go to the person's map, never `sources/`; added expired-permit and online-scams pages.
 - `.gitignore`: `/my-case/` anchored so `templates/my-case/` is tracked; `tests/runs/` ignored.
 
 ## 1.0.0-beta — 2026-11-30
