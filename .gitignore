@@ -2,6 +2,7 @@
 /my-case/
 *.pdf
 *.jpg
+!/media/*.jpg
 *.jpeg
 *.png
 *.heic
@@ -13,3 +14,6 @@
 
 # Test run outputs (fictional, regenerated each run)
 tests/runs/
+
+# Promo video project (kept local)
+brag-output/

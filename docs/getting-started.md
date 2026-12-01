@@ -2,7 +2,7 @@
 
 > ⚠️ AI help only. This is not legal advice. Check every point on the official link yourself.
 
-This takes about 10 minutes. You don't need to know how to code.
+This takes about 10 minutes. You don't need to know how to code. Prefer to watch? → [Quick start video (59 s)](../media/quick-start.mp4)
 
 ## What you need
 - A computer (Mac or Windows).

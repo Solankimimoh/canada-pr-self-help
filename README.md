@@ -1,5 +1,12 @@
 # 🇨🇦 Canada PR Self-Help
 
+*Your PR office, open on your laptop.*
+
+| ▶ What it is (54 s) | ▶ Set it up in 5 steps (59 s) |
+|:---:|:---:|
+| <a href="media/tour.mp4"><img src="media/tour.jpg" width="220" alt="Video: a 54-second tour of Canada PR Self-Help"></a> | <a href="media/quick-start.mp4"><img src="media/quick-start.jpg" width="220" alt="Video: quick start guide in 5 steps"></a> |
+| [Watch the tour](media/tour.mp4) | [Watch the quick start](media/quick-start.mp4) |
+
 **A free AI helper that keeps your own Express Entry permanent residence (PR) application organized. It only uses the official Government of Canada website.**
 
 > ⚠️ **AI help only. This is not legal advice.** AI can make mistakes. Check every point on the official link yourself. This project is not a lawyer, not a licensed immigration consultant, and not part of the Government of Canada or IRCC.
@@ -26,6 +33,19 @@ It is a set of instructions for the Claude app. Claude follows them to become a 
 - ❌ Use blogs, forums, or "AI memory" as a source.
 - 🛑 For harder cases (a past refusal, problems with your status, criminal or medical questions, a letter from IRCC), it tells you to talk to a licensed professional.
 
+**Who does the work?**
+Seven AI helpers. Each one has one job:
+
+| Helper | Its job |
+|---|---|
+| Document Sorter | Names your files and puts them in the right folder |
+| Official Page Finder | Reads canada.ca live and quotes the exact sentence |
+| Path Finder | Shows which program you may fit (CEC, FSW, FST), with the math |
+| Checklist Checker | Counts months, hours and dates in each document |
+| Letter Helper | Checks reference letters against the official job code (NOC) duties |
+| Consistency Checker | Makes sure names, dates and job titles match everywhere |
+| Final Checker | Gives one clear verdict, with the safety rules first |
+
 **Is my information safe?**
 Your files stay in one folder on **your own computer** (`my-case/`). The helper never uploads it to GitHub or saves it anywhere else. Claude reads a file only when you ask it to check that file. → [Safety and privacy](docs/SAFETY-AND-PRIVACY.md)
 
@@ -50,13 +70,15 @@ All guides: [📚 Help center](docs/README.md)
 
 ## Start in 5 steps
 
-1. Get the **Claude desktop app** and sign in with a Pro (or higher) plan.
-2. On this page, click the green **Code** button, then **Download ZIP**. Unzip it.
-3. In the Claude app, open the **Code** tab and choose the unzipped folder.
-4. Type **`/pr-start`** and press Enter.
-5. Follow the questions. Click **"I don't understand — explain please"** whenever you need it.
+About 10 minutes, no coding. Same steps as the [quick start video](media/quick-start.mp4).
 
-Need more detail (including the small Python step)? → [Getting started](docs/getting-started.md)
+1. **Install the app:** get the **Claude desktop app** and sign in with a Pro (or higher) plan.
+2. **Check Python:** on a Mac, open Terminal and type `python3 --version`. On Windows, install Python and tick **"Add python.exe to PATH"**.
+3. **Download the helper:** on this page, click the green **Code** button, then **Download ZIP**. Unzip it.
+4. **Open it in Claude:** open the **Code** tab, choose the unzipped folder, and say yes when it asks to trust the folder.
+5. **Say hi:** type **`/pr-start`** and press Enter. Then follow the questions, and click **"I don't understand — explain please"** whenever you need it.
+
+Need more detail? → [Getting started](docs/getting-started.md)
 
 ## The commands (you type these in the chat)
 
