@@ -1,20 +1,38 @@
 ---
 name: pr-documents
-description: Builds the person's own document list for their chosen Express Entry path from the official pages in the path map — one row per document per family member, split into "for the profile" and "after the invitation (ITA)" — marks long-wait items, and writes the case board. Use for /pr-documents after a path is chosen, or again after an ITA.
+description: Full PR document preparation for the person's Express Entry path — builds their own list (one row per document per family member, "Profile" vs "After ITA"), then helps prepare each document (what it must contain, where and how to get it, timing, translation, scan format), drafts request messages for employers and banks, plans dates backwards from deadlines, and tracks what is ready to upload. Use for /pr-documents, "what documents do I need", "how do I get X", "help me prepare X", or after an ITA.
 ---
-# Personal document list (Official-page finder)
-The list is built for THIS person from their profile and the official pages — never a generic list.
+# PR document preparation (Official-page finder)
+Everything comes from the official pages in `my-case/01-case-file/path-map.md`, applied to THIS person's facts. Every rule has a quote and link.
 
-1. Read `profile.md` (path, marital status, spouse coming, children, jobs, countries lived, status in Canada). Missing a fact the list depends on (e.g. countries lived, children)? Ask it first (numbered choices + "I don't understand — explain please").
-2. Ask the **official-page finder** to read the document pages in `my-case/01-case-file/path-map.md` (program page, documents overview, language test, ECA, and the "After the invitation (ITA)" pages: apply page, police certificates, proof of funds, Schedule A personal history, medical exam, upload formats). Return each required document with its quote and who it applies to.
-3. Apply each quoted rule to the person's facts, one row per document per person:
-   - one police certificate row per country per person (you, spouse, children 18+) that matches the quoted 10-year / 6-months-in-a-row / age-18 rule;
-   - proof of funds only if the quoted rule says the path needs it (quote the exception when it doesn't);
-   - marriage, divorce, birth (children) certificates only when the person's facts trigger the quoted rule;
-   - one proof-of-work row per job in the profile (reference letter elements from the path map);
-   - personal history (Schedule A) row per person who fills it, and copy `templates/my-case/01-case-file/history.md` to `my-case/01-case-file/history.md` if it is missing.
-   Documents the official pages don't name (e.g. pay stubs, tax slips) may be added only as "Optional — your choice, extra proof", never as required.
-4. Write `my-case/01-case-file/documents.md`: Document · Person (PA/SP/child) · Needed when (Profile / After ITA) · Status (Not started / In progress / Needs fix / Final) · Issue date · Expiry · Rule quote (short) · Official link. Profile items first, then After ITA.
-5. Mark "⏳ start early" items (language test, ECA, foreign police certificates) and timing rules (police certificate issue date, medical exam after ITA, 60-day ITA window) — only with quotes.
-6. Explain: drop files in `00-inbox`; check one file or a whole set (e.g. "check all my pay stubs") with `/pr-check`; after an ITA IRCC shows a personal checklist in your account — run `/pr-review` and type it in so we match it.
-7. Next steps (max 3).
+**Start:** if `documents.md` has rows, ask (AskUserQuestion): (a) Prepare my next documents (b) Update my list (new facts or ITA) (c) My plan and dates (d) I don't understand — explain please. No rows yet → do A, then offer B.
+
+## A. Build or update the list
+1. Read `profile.md` (path, marital status, spouse coming, children, jobs, countries lived, status in Canada). Missing a fact the list depends on? Ask it first (numbered choices).
+2. **Official-page finder** reads the document pages in the path map (program, documents overview, language test, ECA, and "After the invitation (ITA)": apply page, police certificates, proof of funds, Schedule A, medical, upload formats). It returns each required document, its quote, and who it applies to.
+3. One row per document per person:
+   - police certificate per country per person (you, spouse, children 18+) matching the quoted 10-year / 6-months-in-a-row / age-18 rule;
+   - proof of funds only if the quoted rule says the path needs it (quote the exception when not);
+   - marriage, divorce, birth (children) certificates only when the facts trigger the quoted rule;
+   - proof of work per job; personal history (Schedule A) per person who fills it (copy `templates/my-case/01-case-file/history.md` if missing);
+   - not in English or French → add a "certified translation" row (quote the translator rule).
+   Documents the pages don't name (pay stubs, tax slips) → "Optional — extra proof", never required.
+4. Write `documents.md`: Document · Person · Needed when (Profile / After ITA) · Status (Not started / Requested / In progress / Needs fix / Final / Ready to upload) · Issue date · Expiry · Rule quote · Official link. Mark ⏳ long-wait items.
+
+## B. Prepare a document (pick the next 1–3 not Final; long-wait first)
+For each, write a prep card in `my-case/01-case-file/prep-cards.md` and show it:
+- **What it must contain:** the official list, quoted (e.g. bank letter items, reference letter items).
+- **Where and how to get it:** the official how-to page (police certificate country page from the "how to get" list, panel physician list, approved language tests, ECA organizations).
+- **Timing:** issue-date, validity and expiry rules, quoted (current-country police certificate, 2-year language results, 12-month medical, passport).
+- **Translation and scan:** certified translator rule if needed; scan rules (e.g. colour) and accepted formats, quoted.
+- **Who:** the person, or the family member who must get it.
+- **Done when:** drop it in `00-inbox` → `/pr-check`.
+If someone else issues it (employer letter, bank letter): offer a **request message** draft listing exactly the official items, filled only with the person's confirmed facts, saved to `08-forms-letters/<PERSON>_Request_<Type>_draft.md`. The person sends it. Never write the document itself as if from the employer, bank or police; never add duties or facts.
+
+## C. Plan and dates
+In `status.md`, add a short plan: each document's "start by" date, working back from known deadlines (60-day ITA window if invited, expiry dates, long waits). Warn about anything that expires before the expected submission date. Dates only from quotes or the person's documents.
+
+## Always
+- Status changes go to `documents.md` and `status.md`. Checked sets can be joined via `/pr-check` into `10-upload-ready`.
+- After an ITA: ask the person to type the IRCC checklist; add every item missing here (`/pr-review` does the final match).
+- Next steps (max 3). Questions are numbered choices with "I don't understand — explain please".

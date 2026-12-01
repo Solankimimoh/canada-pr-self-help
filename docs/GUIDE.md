@@ -10,7 +10,7 @@
 5. Choose your path. Its official pages are saved in `my-case/01-case-file/path-map.md`, so they are never searched again.
 
 ## 2. Documents
-- `/pr-documents` builds your case board (`my-case/01-case-file/documents.md`).
+- `/pr-documents` builds your case board (`my-case/01-case-file/documents.md`). Run it again any time: choose "Prepare my next documents" for prep cards (`prep-cards.md`: what it must contain, where and how to get it, timing, translation, scan rules) and request-message drafts for your employer or bank (in `08-forms-letters`, you send them), or "My plan and dates" for start-by dates and expiry warnings.
 - Drop files in `my-case/00-inbox/` in any order. Then `/pr-check` for one file, or say "check all my pay stubs" to check a whole set: it lists each file's period and numbers, finds missing months or overlaps, adds up the total, and can join the set into one PDF in date order (saved in `10-upload-ready`, originals untouched).
 - After an invitation (ITA): run `/pr-documents` again for the after-ITA list (police certificates per country, proof of funds if your program needs it, medical exam, personal history), fill `my-case/01-case-file/history.md` (activities and addresses with no gaps), then `/pr-review`.
 - Verdicts: ✅ READY · 🔧 NEEDS FIX · 🛑 SEE A PROFESSIONAL.

@@ -27,6 +27,9 @@ Added by the maintainer on 2026-12-01 (all opened live, status 200).
 - After you apply: https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/after-apply.html
 - Documents for the application, who needs each (marriage/birth certificates, family members, translations, accepted formats): see the apply page above, sections "Upload your documents" and "Scan and upload".
 - Police certificates (each country 6+ months in a row in the last 10 years, age 18+; current-country issue-date rule): https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/police-certificates.html
+- How to get a police certificate, country by country: https://www.canada.ca/en/immigration-refugees-citizenship/services/application/medical-police/police-certificates/how.html
+- Panel physicians (only they can do the medical exam): https://secure.cic.gc.ca/PanelPhysicianMedecinDesigne/en/Home
+- Translations ("Certified translator" and affidavit rules): apply page above, section "Translation of documents".
 - Proof of funds (bank letters, 6-month average balance; not needed for CEC): https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/proof-funds.html
 - Personal history and addresses, Schedule A (IMM 5669): "since the age of 18, or the past 10 years", "do not leave any gaps in time": https://www.canada.ca/en/immigration-refugees-citizenship/services/application/application-forms-guides/imm5669.html
 - Accepted upload formats (IRCC Help Centre): https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1124&top=29

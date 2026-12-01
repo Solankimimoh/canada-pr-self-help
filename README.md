@@ -64,7 +64,7 @@ Need more detail (including the small Python step)? → [Getting started](docs/g
 |---|---|
 | `/pr-start` | The very first time. Creates your private folder. |
 | `/pr-profile` | Answer questions about yourself and see which programs may fit you. |
-| `/pr-documents` | Get your own document list: for the profile, and after an invitation (ITA). |
+| `/pr-documents` | Your document helper: your own list (profile and after an invitation), what each document must contain, where to get it, timing, translation, request messages for your employer or bank, and a dated plan. |
 | `/pr-check` | Check one document, or a whole set (like all your pay stubs). Can join a set into one PDF in date order. |
 | `/pr-ask` | Ask any question. Answered from canada.ca only. |
 | `/pr-next` | "What do I do now?" Shows your next 3 tasks. |
