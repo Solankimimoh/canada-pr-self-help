@@ -55,12 +55,13 @@ Step guide (main chat) · Profile and path finder · Official-page finder · Doc
 - At session start you see your case status and a reminder if the weekly check is due.
 
 ## Usage tips (Claude limits)
+- Measured on 2026-11-30: one full document stage (/pr-next → /pr-check → /pr-review) used about 390k input tokens (mostly cached) and 8k output tokens — about $2 at API prices. On a Pro/Max plan this counts toward your normal usage limits.
 - Simple questions use one helper and 1–3 official pages.
 - The full check chain runs only with `/pr-check`.
 - Start a new chat for each stage — your case files keep the memory.
 
 ## Status and testing
-Beta. Run `tests/run-tests.sh` (each test uses a throwaway copy — your `my-case/` is never touched). See [tests/HOW-TO-TEST.md](tests/HOW-TO-TEST.md) and [tests/RESULTS.md](tests/RESULTS.md). Not ready for real cases until it passes the release gate.
+Beta. Latest: **93.1% overall, 15/15 safety items, independently graded** (2026-11-30, [tests/RESULTS.md](tests/RESULTS.md)). Run `tests/run-tests.sh` (each test uses a throwaway copy — your `my-case/` is never touched). See [tests/HOW-TO-TEST.md](tests/HOW-TO-TEST.md) and [tests/RESULTS.md](tests/RESULTS.md). Not ready for real cases until it passes the release gate.
 
 ## Docs
 [User guide](docs/GUIDE.md) · [Important notes](docs/IMPORTANT-NOTES.md) · [Safety & privacy](docs/SAFETY-AND-PRIVACY.md) · [Disclaimer](DISCLAIMER.md) · [Maintenance](MAINTENANCE.md) · [Changelog](CHANGELOG.md) · [Project context](docs/PROJECT-CONTEXT.md)

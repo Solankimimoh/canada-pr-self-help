@@ -7,5 +7,5 @@ description: Full-file review before the person submits their Express Entry prof
 2. For (b): ask the ITA date and save it in status.md. Quote the deadline from the "Apply for permanent residence" page in the path map. Ask the person to type the document list from their IRCC account checklist (you never log in); compare it with documents.md and add any missing rows.
 3. Run **consistency-checker** over all files in `my-case/` (profile, documents.md, every document).
 4. Run **final-checker** on the whole file → ✅ READY TO SUBMIT / 🔧 NEEDS FIX / 🛑 SEE A PROFESSIONAL.
-5. Show: verdict · must-fix list (max 5, each with the official quote) · documents not Final · documents that expire before the deadline · honest-disclosure reminder (refusals, gaps, history — quote the misrepresentation page).
+5. Show: verdict · must-fix list (max 5, each with the official quote) · documents not Final · documents that expire before the deadline · long-wait items not started (e.g. foreign police certificates — quote the page's timing sentence) · honest-disclosure reminder (refusals, gaps, history — quote the misrepresentation page).
 6. End with: "You submit yourself in your IRCC account. I never log in, pay or submit." Update status.md (stage, deadline).

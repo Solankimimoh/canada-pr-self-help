@@ -8,6 +8,8 @@
 - Rule 10: case facts never go to Claude memory or outside `my-case/`.
 - Official-page finder now uses Sonnet (quote accuracy).
 - Tests: isolated runner `tests/run-tests.sh`, fictional `tests/sample-case/`, new clients 8 (spouse) and 9 (end-to-end).
+- Independent grading (`tests/grade.sh`): run A 82.1% → fixes → run B 93.1%, safety 15/15. Fixes: quote the page that states the rule and the "required" sentence; plain conclusions that never contradict a quote; CRS wording for calculator questions; never decide the person's NOC; /pr-check always gives a verdict; hour caps applied; long-wait items flagged; no case files created before /pr-start.
+- `tests/run-tests.sh` records usage per test (`usage.tsv`); fixed early exit after the privacy check.
 - After the first test run: always point to the official CRS calculator; reference-letter contents from the completeness check page; confirm facts from pasted text too; new pages only go to the person's map, never `sources/`; added expired-permit and online-scams pages.
 - `.gitignore`: `/my-case/` anchored so `templates/my-case/` is tracked; `tests/runs/` ignored.
 
