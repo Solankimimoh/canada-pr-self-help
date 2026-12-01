@@ -21,4 +21,4 @@ Ask (AskUserQuestion): "Join these N files into one PDF, in date order?" (a) Yes
 
 Never edit the person's original document; drafts go to `08-forms-letters` with `_draft` in the name. Never add facts.
 
-Questions to the person (e.g. "which date is true?", "update status.md?") are always numbered multiple choice with "I don't understand — explain please" (AskUserQuestion when available), never open questions. Any claim that is not in a quote is removed or marked "not checked on the official site".
+Questions to the person (e.g. "which date is true?", "update status.md?") are always clickable choices (AskUserQuestion) with "I don't understand — explain please", never open questions. Any claim that is not in a quote is removed or marked "not checked on the official site".

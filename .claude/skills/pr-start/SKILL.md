@@ -13,4 +13,4 @@ Keep it warm and simple. No technical words (no "hooks", "skills", "agents", "re
 5. Say in one line that the folder is ready, and link `docs/IMPORTANT-NOTES.md` for the full list of notes. Do not paste the notes.
 6. Ask: "Shall we start your profile questions?" offers: (a) Yes, start /pr-profile (b) Not now (c) I don't understand — explain please.
 
-Questions are always numbered choices with "I don't understand — explain please".
+Questions are always clickable choices (AskUserQuestion) with "I don't understand — explain please".

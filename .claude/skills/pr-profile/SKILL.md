@@ -10,9 +10,14 @@ The official CRS calculator is the main source for the questions. Ask its questi
    - If the tool's questions can't be read (interactive page), use the official CRS criteria page from the path map, and say so.
 
 ## Asking (Part A — the CRS calculator questions)
-- One question at a time, in the tool's order. Skip the ones the tool skips (e.g. no spouse questions if single or the spouse is not coming; no 8a if no job offer).
-- Up to 4 official choices → AskUserQuestion with those choices (exact wording). More than 4 (age, education, scores) → show the official choices as a numbered list in text and let the person type the number.
-- Always also offer "I don't understand — explain please". If chosen: explain simply with an example, quoting the tool's own help text, then ask again.
+- EVERY question is a clickable AskUserQuestion card — never a typed numbered list. In the tool's order. Skip the ones the tool skips (e.g. no spouse questions if single or the spouse is not coming; no 8a if no job offer).
+- Each card has at most 4 options, one of them always "I don't understand — explain please". So:
+  - 3 or fewer official choices → all of them + explain.
+  - More than 3 (marital status, education, years of work) → page them: the 2 most common official choices + "More choices…" + explain; next card the next ones; the last card shows up to 3 + explain. Exact official wording on every choice.
+  - A number (age, test scores) → card with the end choices (e.g. "17 years of age or less", "45 years of age or more") + explain, and the question says "or type your exact age in Other". For the 4 test scores, one card with 4 questions (Speaking, Listening, Reading, Writing), each "type your score in Other".
+- Questions that don't depend on each other may share one card (up to 4), e.g. the Part B yes/no questions.
+- Start each question with "Question X of about Y" and end the message with the calculator link (Source: …) so the person can follow along.
+- If "explain" is chosen: explain simply with an example, quoting the tool's own help text, then show the same card again.
 - Language scores: ask the person to read them from the official result paper, per skill. Don't convert scores yourself unless you quote the official conversion table.
 - Confirm each answer, then save it in the table.
 

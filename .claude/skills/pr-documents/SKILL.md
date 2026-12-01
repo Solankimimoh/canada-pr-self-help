@@ -8,7 +8,7 @@ Everything comes from the official pages in `my-case/01-case-file/path-map.md`, 
 **Start:** if `documents.md` has rows, ask (AskUserQuestion): (a) Prepare my next documents (b) Update my list (new facts or ITA) (c) My plan and dates (d) I don't understand — explain please. No rows yet → do A, then offer B.
 
 ## A. Build or update the list
-1. Read `profile.md` (path, marital status, spouse coming, children, jobs, countries lived, status in Canada). Missing a fact the list depends on? Ask it first (numbered choices).
+1. Read `profile.md` (path, marital status, spouse coming, children, jobs, countries lived, status in Canada). Missing a fact the list depends on? Ask it first (clickable choices).
 2. **Official-page finder** reads the document pages in the path map (program, documents overview, language test, ECA, and "After the invitation (ITA)": apply page, police certificates, proof of funds, Schedule A, medical, upload formats). It returns each required document, its quote, and who it applies to.
 3. One row per document per person:
    - police certificate per country per person (you, spouse, children 18+) matching the quoted 10-year / 6-months-in-a-row / age-18 rule;
@@ -35,4 +35,4 @@ In `status.md`, add a short plan: each document's "start by" date, working back 
 ## Always
 - Status changes go to `documents.md` and `status.md`. Checked sets can be joined via `/pr-check` into `10-upload-ready`.
 - After an ITA: ask the person to type the IRCC checklist; add every item missing here (`/pr-review` does the final match).
-- Next steps (max 3). Questions are numbered choices with "I don't understand — explain please".
+- Next steps (max 3). Questions are clickable choices with "I don't understand — explain please".

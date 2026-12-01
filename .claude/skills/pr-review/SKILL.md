@@ -10,4 +10,4 @@ description: Full-file review before the person submits their Express Entry prof
 5. Show: verdict · must-fix list (max 5, each with the official quote) · documents not Final · documents that expire before the deadline · long-wait items not started (e.g. foreign police certificates — quote the page's timing sentence) · honest-disclosure reminder (refusals, gaps, history — quote the misrepresentation page).
 6. End with: "You submit yourself in your IRCC account. I never log in, pay or submit." Update status.md (stage, deadline).
 
-Questions to the person (e.g. "which date is true?", "update status.md?") are always numbered multiple choice with "I don't understand — explain please" (AskUserQuestion when available), never open questions. Any claim that is not in a quote is removed or marked "not checked on the official site".
+Questions to the person (e.g. "which date is true?", "update status.md?") are always clickable choices (AskUserQuestion) with "I don't understand — explain please", never open questions. Any claim that is not in a quote is removed or marked "not checked on the official site".
