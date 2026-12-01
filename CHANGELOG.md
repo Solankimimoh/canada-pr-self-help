@@ -1,4 +1,9 @@
 # Changelog
+## Unreleased
+- README rewritten in plain language for non-technical applicants, with a "which guide is for you" table.
+- New help center (`docs/README.md`): getting started, FAQ and word list, and guides for helpers, professionals and developers.
+- `/pr-check`, `/pr-review`, `/pr-next`: questions are always numbered choices with "explain please"; unquoted claims are removed (fixes the C5/C3 misses from the independent grade).
+
 ## 1.1.0-beta — 2026-11-30
 - Path maps: all 34 links opened live; 9 moved pages updated (site now uses `who-can-apply/`), wrong CRS criteria link fixed, dead reference-letter link removed. Added pages for safety rules (misrepresentation, maintained status, restore status, inadmissibility, certified translator, representatives), CRS high-wage occupations (change of 2026-11-03), job offers, category-based rounds, e-APR, after-apply, medical exam.
 - Profile questions now copy the official CRS calculator (same order, wording and choices) + Part B for program facts (Quebec, status, refusals, jobs, funds, police-certificate countries).

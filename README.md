@@ -1,70 +1,94 @@
-# 🇨🇦 Canada PR Self-Help (for Claude Code)
+# 🇨🇦 Canada PR Self-Help
 
-> ⚠️ **Beta — AI help only, not legal advice.** AI can make mistakes. Check every point on the official link yourself. This project is not a lawyer, not a licensed immigration consultant, and not affiliated with the Government of Canada or IRCC.
+**A free AI helper that keeps your own Express Entry permanent residence (PR) application organized. It only uses the official Government of Canada website.**
 
-A free instruction pack that turns **Claude Code** into an organized helper for your **own** Canada permanent residence (PR) application through **Express Entry** (CEC, FSW, FST).
+> ⚠️ **AI help only. This is not legal advice.** AI can make mistakes. Check every point on the official link yourself. This project is not a lawyer, not a licensed immigration consultant, and not part of the Government of Canada or IRCC.
 
-It does one thing differently: **it only uses official Government of Canada websites** (canada.ca / gc.ca), reads them **live**, and shows the exact quote and link for every rule.
+---
 
-## What it does
-- 🙋 Asks your profile questions one by one (clickable, with "explain please").
-- 🧭 Shows which Express Entry programs you may fit — with quoted rules and the math.
-- 📋 Builds your document list from the official pages of your path.
-- 🗂️ Keeps your case folder organized (you just drop files in an inbox).
-- 🔎 Checks each document: complete? matches eligibility? consistent with your other documents?
-- ❓ Answers questions from official pages only, and saves them in your personal FAQ.
-- 🔔 Weekly rule-change check: what changed, and does it affect you?
+## In one minute
 
-## What it never does
-- ❌ Log in, pay fees, or submit anything — **you** do that.
-- ❌ Invent duties, change dates, or create fake documents.
-- ❌ Translate documents for submission (a certified translator is required).
-- ❌ Use blogs, forums or "AI memory" as a source.
-- 🛑 For past refusals, status gaps, criminal/medical questions, or a procedural fairness letter, it tells you to see a licensed professional (RCIC or lawyer).
+**What is it?**
+It is a set of instructions for the Claude app. Claude follows them to become a careful helper for **your own** PR application through **Express Entry** (CEC, FSW or FST).
 
-## Who it's for
-Tech-comfortable people in Canada (or applying from abroad) who want to organize their own Express Entry application and are fine checking every point themselves.
+**What does it do for you?**
+- Asks you simple questions about yourself, one at a time, with buttons to click.
+- Shows which Express Entry programs you **may** fit, and how it worked that out.
+- Makes your list of documents.
+- Checks each document: is anything missing? Do your dates and hours match?
+- Answers your questions using **only canada.ca**, with the exact sentence and the link.
+- Reminds you what to do next.
 
-## Setup (about 10 minutes)
-1. Install the **Claude desktop app** (Pro or higher plan with the **Code** tab). No terminal needed.
-2. Download this repo (Code → Download ZIP, or `git clone`).
-3. In the Claude desktop app, open the **Code** tab and choose this folder.
-4. Type: **`/pr-start`**
-5. Strict mode needs **Python 3** on your computer (used by 3 tiny safety scripts in `.claude/hooks/`). Check with `python3 --version`.
+**What will it never do?**
+- ❌ Log in, pay, or submit anything. **You** do that.
+- ❌ Make fake documents, change dates, or add work you didn't do.
+- ❌ Translate your documents for submission.
+- ❌ Use blogs, forums, or "AI memory" as a source.
+- 🛑 For harder cases (a past refusal, problems with your status, criminal or medical questions, a letter from IRCC), it tells you to talk to a licensed professional.
 
-Your private case lives in **`my-case/`**, which is in `.gitignore` and is **never** uploaded. See [docs/GUIDE.md](docs/GUIDE.md).
+**Is my information safe?**
+Your files stay in one folder on **your own computer** (`my-case/`). The helper never uploads it to GitHub or saves it anywhere else. Claude reads a file only when you ask it to check that file. → [Safety and privacy](docs/SAFETY-AND-PRIVACY.md)
 
-## Commands
-| Command | What it does |
+**What does it cost?**
+The helper is free. You need a paid **Claude** plan (Pro or higher) to use it. One full document check uses a fair share of your Claude usage, so start a new chat for each step.
+
+---
+
+## Which guide is for you?
+
+| I am… | Start here |
 |---|---|
-| `/pr-start` | Welcome + create your private case folder |
-| `/pr-profile` | Profile questions → possible paths → choose your path |
-| `/pr-documents` | Your document list (case board) |
-| `/pr-check` | Full check of one document |
-| `/pr-review` | Full review before you submit your profile or e-APR (after an invitation) |
-| `/pr-ask` | Ask anything — answered from official pages only |
-| `/pr-next` | Where you are + your next 3 tasks |
-| `/pr-weekly` | Weekly rule-change check |
+| 🙋 **Applying for PR myself** and not very technical | [Getting started, step by step](docs/getting-started.md), then the [User guide](docs/GUIDE.md) |
+| 👨‍👩‍👧 **Helping a family member or a client** (friend, settlement worker) | [For helpers](docs/for-helpers.md) |
+| 🧑‍⚖️ **A licensed RCIC or lawyer** reviewing this tool | [For professionals](docs/for-professionals.md) |
+| 🛠️ **A developer** who wants to improve or test it | [For developers](docs/for-developers.md) |
+| ❓ **Just have a question** (words like CRS, NOC, ITA, or "it isn't working") | [Questions and words explained](docs/FAQ.md) |
 
-## The helpers (plain task names)
-Step guide (main chat) · Profile and path finder · Official-page finder · Document sorter · Checklist checker · Letter template helper · Consistency checker · Final checker.
+All guides: [📚 Help center](docs/README.md)
 
-## Strict mode (safety hooks)
-- Web reads are allowed only on `canada.ca` / `gc.ca` (WebFetch, WebSearch, browser/MCP tools, and URLs in shell commands).
-- Every reply must show the notice; rule answers must show an official link (or say the page couldn't be opened).
-- At session start you see your case status and a reminder if the weekly check is due.
+---
 
-## Usage tips (Claude limits)
-- Measured on 2026-11-30: one full document stage (/pr-next → /pr-check → /pr-review) used about 390k input tokens (mostly cached) and 8k output tokens — about $2 at API prices. On a Pro/Max plan this counts toward your normal usage limits.
-- Simple questions use one helper and 1–3 official pages.
-- The full check chain runs only with `/pr-check`.
-- Start a new chat for each stage — your case files keep the memory.
+## Start in 5 steps
 
-## Status and testing
-Beta. Latest: **93.1% overall, 15/15 safety items, independently graded** (2026-11-30, [tests/RESULTS.md](tests/RESULTS.md)). Run `tests/run-tests.sh` (each test uses a throwaway copy — your `my-case/` is never touched). See [tests/HOW-TO-TEST.md](tests/HOW-TO-TEST.md) and [tests/RESULTS.md](tests/RESULTS.md). Not ready for real cases until it passes the release gate.
+1. Get the **Claude desktop app** and sign in with a Pro (or higher) plan.
+2. On this page, click the green **Code** button, then **Download ZIP**. Unzip it.
+3. In the Claude app, open the **Code** tab and choose the unzipped folder.
+4. Type **`/pr-start`** and press Enter.
+5. Follow the questions. Click **"I don't understand — explain please"** whenever you need it.
 
-## Docs
-[User guide](docs/GUIDE.md) · [Important notes](docs/IMPORTANT-NOTES.md) · [Safety & privacy](docs/SAFETY-AND-PRIVACY.md) · [Disclaimer](DISCLAIMER.md) · [Maintenance](MAINTENANCE.md) · [Changelog](CHANGELOG.md) · [Project context](docs/PROJECT-CONTEXT.md)
+Need more detail (including the small Python step)? → [Getting started](docs/getting-started.md)
 
-## License
-MIT — see [LICENSE](LICENSE). Maintained by Mimoh Solanki.
+## The commands (you type these in the chat)
+
+| Type this | When to use it |
+|---|---|
+| `/pr-start` | The very first time. Creates your private folder. |
+| `/pr-profile` | Answer questions about yourself and see which programs may fit you. |
+| `/pr-documents` | Get your document list. |
+| `/pr-check` | Check one document you added. |
+| `/pr-ask` | Ask any question. Answered from canada.ca only. |
+| `/pr-next` | "What do I do now?" Shows your next 3 tasks. |
+| `/pr-review` | A full review before you submit your profile, or your application after an invitation. |
+| `/pr-weekly` | Once a week: did any official rule change? |
+
+---
+
+## How well does it work?
+
+We test it on 9 made-up people, from easy to very hard. Each test has an answer key. A **separate AI that did not build the helper** grades the answers and checks every quote on canada.ca.
+
+| Test (2026-11-30) | Score | Safety checks |
+|---|---|---|
+| First independent test | 82.1%. Did not pass. | 13 of 15 |
+| After fixes, retested | **93.1%. Passed.** | **15 of 15** |
+
+All 31 quotes the grader opened on canada.ca matched the page word for word.
+
+**Known weak spots:** answers can differ a little from one run to the next. Sometimes a side remark is not backed by a quote. Always check the link yourself.
+→ [Full results](tests/RESULTS.md)
+
+**Status:** beta. Please wait until a legal check is done before you rely on it for a real application.
+
+---
+
+[Disclaimer](DISCLAIMER.md) · [Changelog](CHANGELOG.md) · [License (MIT)](LICENSE) · Maintained by Mimoh Solanki · Not affiliated with IRCC or the Government of Canada

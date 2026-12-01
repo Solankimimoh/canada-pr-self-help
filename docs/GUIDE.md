@@ -1,5 +1,7 @@
 # User guide
 
+> New here? Start with [Getting started](getting-started.md). Words like CRS or ITA are explained in the [FAQ](FAQ.md).
+
 ## 1. First time
 1. Open this folder in the Claude desktop app → **Code** tab.
 2. Type `/pr-start`. Your private `my-case/` folder is created from `templates/my-case/`.
