@@ -26,10 +26,10 @@ Download it from claude.ai and sign in.
 3. If Claude asks whether you trust the folder, say yes. This lets the safety scripts run.
 
 ## Step 5: Say hello
-Type `/pr-start` and press Enter. The helper will:
-- explain what it does, in 6 short points
+Type `hi` (or `/pr-start`) and press Enter. The helper will:
+- show a short welcome: what it does and a 3-step quick start
 - create your private folder `my-case/`
-- show the important notes
+- link the important notes
 - offer to start your profile questions
 
 ## What a normal session looks like
