@@ -6,6 +6,7 @@
 - [Getting started, step by step](getting-started.md): install the app and do your first run
 - [User guide](GUIDE.md): the full journey, from profile to submitting
 - [Questions and words explained](FAQ.md): CRS, NOC, ITA, e-APR, and what to do when something isn't working
+- [Welcome message](WELCOME.md): what you see when you first say "hi"
 - [Important notes](IMPORTANT-NOTES.md): 8 rules to remember
 - [Safety and privacy](SAFETY-AND-PRIVACY.md): where your files stay
 

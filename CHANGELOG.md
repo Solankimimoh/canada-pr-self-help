@@ -1,5 +1,6 @@
 # Changelog
 ## Unreleased
+- Friendly first welcome: "hi" now shows a plain-language introduction and a 3-step quick start (`docs/WELCOME.md`); returning people get "Welcome back" with their next 3 tasks. Tested with a fresh "hi" in both cases.
 - README rewritten in plain language for non-technical applicants, with a "which guide is for you" table.
 - New help center (`docs/README.md`): getting started, FAQ and word list, and guides for helpers, professionals and developers.
 - `/pr-check`, `/pr-review`, `/pr-next`: questions are always numbered choices with "explain please"; unquoted claims are removed (fixes the C5/C3 misses from the independent grade).
