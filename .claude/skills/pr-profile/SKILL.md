@@ -1,32 +1,43 @@
 ---
 name: pr-profile
-description: Asks the person's profile questions one by one (clickable multiple choice with explain option), saves profile.md, then finds possible Express Entry paths (CEC, FSW, FST) from official pages. Use for /pr-profile or when the profile is missing.
+description: Asks the person's profile questions with clickable forms (every official choice, explain option), saves profile.md as it goes, resumes where they stopped, then finds possible Express Entry paths (CEC, FSW, FST) from official pages. Use for /pr-profile or when the profile is missing.
 ---
 # Profile questions and paths
-The official CRS calculator is the main source for the questions. Ask its questions in its order, with its exact wording and its exact answer choices — nothing added, nothing missed.
+The official CRS calculator is the source: its questions, its order, its exact wording and choices (`choices.md`) — nothing added, nothing missed.
 
-## Before asking
-1. Open the CRS calculator page live (link in `my-case/01-case-file/profile.md` Part A). Compare its questions with the Part A table. If a question was added, removed or reworded, use the page's version, update the table, and tell the person "the official tool changed on <date>".
-   - If the tool's questions can't be read (interactive page), use the official CRS criteria page from the path map, and say so.
+## 1. Start (no web reading needed)
+- No `my-case/` → say "not saved yet, run /pr-start" and stop.
+- Read `my-case/01-case-file/profile.md`. If the template (`templates/my-case/01-case-file/profile.md`) has rows or lines the person's file lacks, add them (keep their answers).
+- Re-open the calculator page only if `choices.md` "copied" date is older than 7 days. Then compare questions and choices; if changed, update `choices.md` and the template, and tell the person "the official tool changed on <date>". Otherwise no page read.
+- Already answered? Show their saved answers in one short list and ask once: keep / change some / start over. Ask only what is still "—".
+- status.md: stage = "Profile".
 
-## Asking (Part A — the CRS calculator questions)
-- EVERY question is a clickable AskUserQuestion card — never a typed numbered list. In the tool's order. Skip the ones the tool skips (e.g. no spouse questions if single or the spouse is not coming; no 8a if no job offer).
-- Each card has at most 4 options, one of them always "I don't understand — explain please". So:
-  - 3 or fewer official choices → all of them + explain.
-  - More than 3 (marital status, education, years of work) → page them: the 2 most common official choices + "More choices…" + explain; next card the next ones; the last card shows up to 3 + explain. Exact official wording on every choice.
-  - A number (age, test scores) → card with the end choices (e.g. "17 years of age or less", "45 years of age or more") + explain, and the question says "or type your exact age in Other". For the 4 test scores, one card with 4 questions (Speaking, Listening, Reading, Writing), each "type your score in Other".
-- Questions that don't depend on each other may share one card (up to 4), e.g. the Part B yes/no questions.
-- Start each question with "Question X of about Y" and end the message with the calculator link (Source: …) so the person can follow along.
-- If "explain" is chosen: explain simply with an example, quoting the tool's own help text, then show the same card again.
-- Language scores: ask the person to read them from the official result paper, per skill. Don't convert scores yourself unless you quote the official conversion table.
-- Confirm each answer, then save it in the table.
+## 2. Part A — calculator questions (forms)
+- One form (show_widget, elicitation) per group, in this order. Skip questions per "Shown when" in `choices.md`:
+  1. You: 1, 3, 4, 4b (+ 4c if 4b = Yes, as the next form).
+  2. Spouse status: 2i, 2ii (only if Married / Common-Law).
+  3. Language: 5i, 5ii test + 4 score boxes (Speaking, Listening, Reading, Writing) + test date; 5iii same, optional.
+  4. Work: 6i, 6v (+ 6ii–6iv on the next form if 6i ≥ 1 year).
+  5. Extras: 7, 8 (+ 8a), 9, 10.
+  6. Spouse (only if coming): 11, 12, 13 + scores.
+- Every official choice is a clickable option with its exact text (age: every year). Never page choices or hide them behind "Other". Each question also has "I don't understand — explain please".
+- Question text = the official wording, numbered as in Part A. Above the form, one line: "Form X of about 6" + the calculator link.
+- Scores: typed exactly as on the official result paper. Never convert scores unless quoting the official conversion table.
+- Help text: quote the tool's note under a question only when the person picks "explain" (e.g. 4b's conditions, 10's sibling rules), then show that question again.
+- After each form: show the answers in one short list ("Saved: …"), write them to the Part A table right away, and move on. The person can say "change X" anytime. No separate confirm step.
+- If forms can't be shown: same groups, every official choice as a numbered list in text.
 
-## Asking (Part B — facts the programs need)
-Then ask Part B of profile.md in its order (Quebec plan, status, gaps, refusals, criminal/medical, each job, ECA, funds and family size, countries lived 6+ months, dependent children, passport last 4 digits).
-- Any "yes" to a gap, work after expiry, refusal, or criminal/medical question → note it and apply CLAUDE.md rule 7 (stop and see a licensed professional, with official links). Keep collecting the other facts.
+## 3. Part B — facts the programs need
+- Same form style, in profile.md order:
+  1. Yes/no safety form: outside Quebec? · any time without status or work after a permit expired? · any refusal or removal, any country? · criminal charge/conviction or serious medical question?
+  2. Status now: country, permit type, expiry date.
+  3. Jobs: one row per job (title, employer, country, start, end, hours/week, paid, student at the same time, self-employed). "Add another job" until done. Never pick their NOC; leave "NOC" blank unless they know it.
+  4. ECA, settled funds and family size (FSW/FST only), countries lived 6+ months (you, spouse, children 18+), children (number, ages, coming), passport last 4 digits + expiry.
+- Any "yes" in the safety form → note it and apply CLAUDE.md rule 7 (stop; see a licensed professional, with official links). Keep collecting the rest.
+- Mask ID numbers to last 4 digits. Save after each form.
 
-## Then
-- Call the **profile-path-finder** helper. Show programs: likely / not yet / needs info, with quotes and math.
-- Tell the person to run the official CRS calculator themselves with the same answers (link), and type back their score. Save it in Part A.
-- Ask them to choose a path (AskUserQuestion). Copy the matching map from `sources/path-maps/` into `my-case/01-case-file/path-map.md` (plus `common.md`). This map is used for every later question.
-- Update status.md: stage = "Path chosen".
+## 4. Paths
+- Call the **profile-path-finder** helper. Show programs: likely / not yet / needs info, with quotes and the math.
+- Ask the person to enter the same answers in the official CRS calculator and the Come to Canada tool (links from the map), and type back their score. Save it in Part A with the date.
+- Ask them to choose a path (AskUserQuestion). Copy the matching map from `sources/path-maps/` plus `common.md` into `my-case/01-case-file/path-map.md`.
+- status.md: stage = "Path chosen". Log pages used in source-ledger.md.

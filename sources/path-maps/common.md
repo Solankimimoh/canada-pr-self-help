@@ -3,6 +3,7 @@ Links checked live by the maintainer on 2026-11-30 (status 200), plus 2 pages fo
 
 ## Profile, score, draws
 - Who can apply (overview): https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply.html
+- Come to Canada tool (eligibility check, linked from "Who can apply", added 2026-12-01): https://www.canada.ca/en/immigration-refugees-citizenship/services/come-canada-tool-immigration-express-entry.html
 - CRS calculator (official tool — profile questions copy it): https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score.html
 - CRS criteria (points, written list): https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html
 - High-wage occupations (CRS change of 2026-11-03): https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/high-wage.html
