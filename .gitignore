@@ -13,3 +13,6 @@
 
 # Test run outputs (fictional, regenerated each run)
 tests/runs/
+
+# /brag launch video output
+brag-output*/
