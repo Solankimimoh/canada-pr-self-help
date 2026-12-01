@@ -11,7 +11,8 @@
 
 ## 2. Documents
 - `/pr-documents` builds your case board (`my-case/01-case-file/documents.md`).
-- Drop files in `my-case/00-inbox/` in any order. Then `/pr-check`.
+- Drop files in `my-case/00-inbox/` in any order. Then `/pr-check` for one file, or say "check all my pay stubs" to check a whole set: it lists each file's period and numbers, finds missing months or overlaps, adds up the total, and can join the set into one PDF in date order (saved in `10-upload-ready`, originals untouched).
+- After an invitation (ITA): run `/pr-documents` again for the after-ITA list (police certificates per country, proof of funds if your program needs it, medical exam, personal history), fill `my-case/01-case-file/history.md` (activities and addresses with no gaps), then `/pr-review`.
 - Verdicts: ✅ READY · 🔧 NEEDS FIX · 🛑 SEE A PROFESSIONAL.
 
 ## 3. Every day / week
@@ -24,5 +25,5 @@
 Prefer Drive? Move `my-case/` into your Google Drive for desktop folder and keep a shortcut here. Keep the Drive folder **private** (share only with your spouse/partner, never "anyone with the link").
 
 ## 5. Folder structure
-`00-inbox` · `01-case-file` (status, profile, path map, source ledger, case board, FAQ, notes) · `02-identity-civil` · `03-language` · `04-education` · `05-work` · `06-status-in-canada` · `07-police-medical` · `08-forms-letters` · `09-submitted-ircc-mail` · `99-archive`
+`00-inbox` · `01-case-file` (status, profile, path map, source ledger, case board, FAQ, notes) · `02-identity-civil` · `03-language` · `04-education` · `05-work` · `06-status-in-canada` · `07-police-medical` · `08-forms-letters` · `09-submitted-ircc-mail` · `10-upload-ready` (joined PDFs you check before uploading) · `99-archive`
 File names: `PA_` principal applicant, `SP_` spouse/partner, e.g. `PA_Passport_2026-11.pdf`.

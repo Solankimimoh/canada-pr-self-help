@@ -1,5 +1,9 @@
 # Changelog
 ## Unreleased
+- `/pr-check` checks a whole set at once (e.g. all pay stubs for a job): each file's period and numbers, missing months, overlaps, changes, and the total vs the quoted rule. After the facts are confirmed it can join the set into one PDF in date order (`my-case/10-upload-ready/`, originals untouched) with the new `.claude/scripts/merge_pdfs.py` (self-test: `tests/merge-selftest.py`).
+- `/pr-documents` builds a personal list from the profile: one row per document per family member, "Profile" vs "After ITA", police certificates per country (10 years, 6 months in a row, age 18+), proof of funds only when the program needs it, certificates only when triggered. Documents the official pages don't name (pay stubs) are marked optional.
+- Personal history: new `history.md` (activities + addresses, Schedule A rule "since the age of 18, or the past 10 years", "do not leave any gaps in time"); the consistency checker finds gaps and `/pr-review` makes them must-fix.
+- Path map: after-ITA pages added (police certificates, proof of funds, Schedule A IMM 5669, accepted upload formats), opened live 2026-12-01. Profile asks about dependent children.
 - Friendly first welcome: "hi" now shows a plain-language introduction and a 3-step quick start (`docs/WELCOME.md`); returning people get "Welcome back" with their next 3 tasks. Tested with a fresh "hi" in both cases.
 - README rewritten in plain language for non-technical applicants, with a "which guide is for you" table.
 - New help center (`docs/README.md`): getting started, FAQ and word list, and guides for helpers, professionals and developers.

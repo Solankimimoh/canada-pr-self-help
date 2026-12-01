@@ -9,11 +9,13 @@ It is a Claude Code project pack. There is no app and no server.
 | Commands | `.claude/skills/pr-*/SKILL.md` | `/pr-start`, `/pr-profile`, `/pr-documents`, `/pr-check`, `/pr-ask`, `/pr-next`, `/pr-review`, `/pr-weekly` |
 | Helpers | `.claude/agents/*.md` | Official-page finder, profile-path finder, document sorter, checklist checker, letter template helper, consistency checker, final checker |
 | Safety scripts | `.claude/hooks/*.py` | `official_only.py` blocks non-official URLs (WebFetch, WebSearch, Bash, MCP browse tools). `answer_check.py` requires the notice and an official link. `session_start.py` shows case status. |
+| Scripts | `.claude/scripts/merge_pdfs.py` | Joins checked PDFs in date order into `my-case/10-upload-ready/`. Only inside `my-case/`, never overwrites, uses pypdf or the macOS join tool. |
 | Official links | `sources/path-maps/` | Checked pages for each program. Users copy them into `my-case/`. Only maintainers edit this folder. |
 | Case template | `templates/my-case/` | Folder structure, profile (Part A uses the CRS calculator's exact wording), ledger, case board |
 
 ## Testing
 - `python3 tests/hook-selftest.py`: safety-script checks (16 cases).
+- `python3 tests/merge-selftest.py`: PDF join checks (5 cases).
 - `tests/run-tests.sh`: runs the 9 test clients through `claude -p`, each in a throwaway copy (live canada.ca reads). Usage is logged to `usage.tsv`.
 - `tests/grade.sh`: an **independent** grader in a fresh folder that sees only the answer keys and the outputs, and spot-checks quotes live.
 - Release gate: [`tests/expected/PASS-MARK.md`](../tests/expected/PASS-MARK.md). Details: [`tests/HOW-TO-TEST.md`](../tests/HOW-TO-TEST.md).

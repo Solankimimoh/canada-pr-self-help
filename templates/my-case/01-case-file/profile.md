@@ -44,5 +44,6 @@ CRS score the person got from the official tool: —   (date: —)
   - —
 - ECA done? (organization, date, result) — —
 - Settled funds available and number of family members (FSW/FST only) — —
-- Countries lived 6+ months in a row since age 18 (police certificates) — —
+- Countries lived 6+ months in a row in the last 10 years, since age 18 — for you, spouse and children 18+ (police certificates) — —
+- Dependent children: number, ages, coming with you or not — —
 - Passport (last 4 digits only) · expiry — —

@@ -17,7 +17,7 @@ The official CRS calculator is the main source for the questions. Ask its questi
 - Confirm each answer, then save it in the table.
 
 ## Asking (Part B — facts the programs need)
-Then ask Part B of profile.md in its order (Quebec plan, status, gaps, refusals, criminal/medical, each job, ECA, funds and family size, countries lived 6+ months, passport last 4 digits).
+Then ask Part B of profile.md in its order (Quebec plan, status, gaps, refusals, criminal/medical, each job, ECA, funds and family size, countries lived 6+ months, dependent children, passport last 4 digits).
 - Any "yes" to a gap, work after expiry, refusal, or criminal/medical question → note it and apply CLAUDE.md rule 7 (stop and see a licensed professional, with official links). Keep collecting the other facts.
 
 ## Then

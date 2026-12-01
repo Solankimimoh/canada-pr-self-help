@@ -22,8 +22,14 @@ Links checked live by the maintainer on 2026-11-30 (status 200), plus 2 pages fo
 - Certified translator rule (see "Certified translator" box): https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/apply-permanent-residence.html
 
 ## After the invitation (ITA)
+Added by the maintainer on 2026-12-01 (all opened live, status 200).
 - Apply for permanent residence (e-APR, fees, submit): https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/apply-permanent-residence.html
 - After you apply: https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/after-apply.html
+- Documents for the application, who needs each (marriage/birth certificates, family members, translations, accepted formats): see the apply page above, sections "Upload your documents" and "Scan and upload".
+- Police certificates (each country 6+ months in a row in the last 10 years, age 18+; current-country issue-date rule): https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/police-certificates.html
+- Proof of funds (bank letters, 6-month average balance; not needed for CEC): https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/proof-funds.html
+- Personal history and addresses, Schedule A (IMM 5669): "since the age of 18, or the past 10 years", "do not leave any gaps in time": https://www.canada.ca/en/immigration-refugees-citizenship/services/application/application-forms-guides/imm5669.html
+- Accepted upload formats (IRCC Help Centre): https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1124&top=29
 - Medical exam (PR): https://www.canada.ca/en/immigration-refugees-citizenship/services/application/medical-police/medical-exams/requirements-permanent-residents.html
 - Fees: https://ircc.canada.ca/english/information/fees/fees.asp
 

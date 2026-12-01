@@ -36,7 +36,7 @@ Type `/pr-start` and press Enter. The helper will:
 1. **First day:** `/pr-start`, then `/pr-profile`. Answer the questions by clicking.
 2. Open the official **CRS calculator** yourself with the same answers (the helper gives you the link). Tell the helper your score.
 3. Choose your program, then type `/pr-documents` to get your list.
-4. Whenever you get a document, put the file in `my-case/00-inbox/` and type `/pr-check`.
+4. Whenever you get a document, put the file in `my-case/00-inbox/` and type `/pr-check`. Got many of one kind, like pay stubs? Say "check all my pay stubs".
 5. Any time, type `/pr-next` to see what to do next.
 
 ## Tips
