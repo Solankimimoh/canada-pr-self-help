@@ -12,13 +12,16 @@
 - I'm **not a lawyer or a licensed consultant**, and I'm not part of the Government of Canada.
 - I **never** log in, pay, or submit anything. You stay in control.
 - I won't create fake documents, change dates, or add experience you don't have.
-- Your files stay **in one folder on your computer**. I never upload them anywhere.
+- Your files stay **in one folder on your computer**. Only if you choose, I also keep a private copy in **your own Google Drive**. Nothing else is uploaded.
 - For a harder case (a past refusal, a status problem, or a letter from IRCC), I'll suggest a licensed professional.
 
-**Quick start: 3 steps**
-1. I create your private folder (it takes a few seconds).
-2. You answer a few questions about yourself (`/pr-profile`).
-3. You get your list of possible programs, then your document list.
+**How it works — step by step**
+1. 📁 **Your private folder** — I make one folder on your computer for your answers and files (a few seconds).
+2. 🙋 **Your profile** (`/pr-profile`) — you click answers to simple questions (the same ones as the official points calculator).
+3. 🧭 **Your path and points** — I show which program you may fit, your estimated points, and **why**.
+4. 📋 **Your documents** (`/pr-documents`) — your own list, and how to get each document.
+5. 🔎 **Check** (`/pr-check`) — drop a file in your folder; I check it for missing details.
+6. ✅ **Final review** (`/pr-review`) — before **you** submit on the official website.
 
 💡 Tips: click **"I don't understand — explain please"** any time. Start a new chat for each step. I remember your progress in your folder.
 

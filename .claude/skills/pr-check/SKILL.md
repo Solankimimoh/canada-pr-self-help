@@ -19,6 +19,6 @@ Ask (AskUserQuestion): "Join these N files into one PDF, in date order?" (a) Yes
 - Originals stay where they are. Tell the person to open the new file and check every page before uploading. Add the file to documents.md.
 - If the script says "Not merged", show its message and stop. Never install anything without asking.
 
-Never edit the person's original document; drafts go to `08-forms-letters` with `_draft` in the name. Never add facts.
+Never edit the person's original document; drafts and notes go to `01-case-file/drafts/` with `_draft` in the name. Never add facts.
 
 Questions to the person (e.g. "which date is true?", "update status.md?") are always clickable choices (AskUserQuestion) with "I don't understand — explain please", never open questions. Any claim that is not in a quote is removed or marked "not checked on the official site".

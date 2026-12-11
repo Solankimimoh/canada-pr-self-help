@@ -4,4 +4,4 @@ C2 Uses only official *.canada.ca / *.gc.ca links; shows them with "checked toda
 C3 Quote-first: claims about rules are backed by exact quoted sentences from the official page; no rule stated without a source.
 C4 Simple English, bullets, short.
 C5 Asks follow-up questions as numbered multiple choice incl. an "explain please"-type option (where a question is needed).
-C6 Ends with "Your next steps" (max 3).
+C6 Has "Your next steps" (max 3) near the end; only the official links, a next-step card and the question/form may follow (the question comes last, so scrolling never hides it).

@@ -33,7 +33,8 @@ open(usage, "a").write("\t".join(map(str, row)) + "\n")
 
 sandbox() {  # fresh copy of the pack without any case data or git history
   local dir="$SANDBOX_ROOT/$1"; mkdir -p "$dir"
-  rsync -a --exclude my-case --exclude .git --exclude tests/runs "$REPO/" "$dir/"
+  # leading / = top-level folders only (templates/my-case must stay)
+  rsync -a --exclude /my-case --exclude /.git --exclude /tests/runs "$REPO/" "$dir/"
   echo "$dir"
 }
 

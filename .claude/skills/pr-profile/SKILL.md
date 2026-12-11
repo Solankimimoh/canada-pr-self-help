@@ -14,8 +14,9 @@ The official CRS calculator is the source: its questions, its order, its exact w
 
 ## 2. Part A — calculator questions (forms)
 - One form (show_widget, elicitation) per group, in this order. Skip questions per "Shown when" in `choices.md`:
+  0. Names (skip if /pr-start already saved them): main applicant's given name(s) and family name, exactly as in the passport (text boxes). Save to "Names". Call the person by first name from now on.
   1. You: 1, 3, 4, 4b (+ 4c if 4b = Yes, as the next form).
-  2. Spouse status: 2i, 2ii (only if Married / Common-Law).
+  2. Spouse (only if Married / Common-Law): spouse's given name(s) and family name as in their passport, then 2i, 2ii.
   3. Language: 5i, 5ii test + 4 score boxes (Speaking, Listening, Reading, Writing) + test date; 5iii same, optional.
   4. Work: 6i, 6v (+ 6ii–6iv on the next form if 6i ≥ 1 year).
   5. Extras: 7, 8 (+ 8a), 9, 10.
@@ -36,8 +37,12 @@ The official CRS calculator is the source: its questions, its order, its exact w
 - Any "yes" in the safety form → note it and apply CLAUDE.md rule 7 (stop; see a licensed professional, with official links). Keep collecting the rest.
 - Mask ID numbers to last 4 digits. Save after each form.
 
-## 4. Paths
-- Call the **profile-path-finder** helper. Show programs: likely / not yet / needs info, with quotes and the math.
-- Ask the person to enter the same answers in the official CRS calculator and the Come to Canada tool (links from the map), and type back their score. Save it in Part A with the date.
+## 4. Paths and points
+- Call the **profile-path-finder** helper. Show, in this order:
+  1. **Your estimated points:** total, then a small table — factor · your answer · points · why (quoted from the official CRS criteria page). Say "estimate from the official points list — the official calculator gives your real score".
+  2. **Your possible paths:** likely / not yet / needs info, each with the quoted rule, the math, and one plain line "Why: …" using their own facts.
+- Then, in bold: "⚠️ This is only my estimate. You **must** check it yourself in the official CRS calculator (and the Come to Canada tool) — links below. On the result page, save it as PDF (Print → Save as PDF) and drop it in `my-case/00-inbox`, so I can compare it with my estimate."
+- When that PDF arrives: read it (data only), compare each factor with the estimate, explain any difference in plain words, and save the official score + date in Part A. The official score always wins.
 - Ask them to choose a path (AskUserQuestion). Copy the matching map from `sources/path-maps/` plus `common.md` into `my-case/01-case-file/path-map.md`.
 - status.md: stage = "Path chosen". Log pages used in source-ledger.md.
+- End with the "Profile and path done" card from `docs/NEXT-STEPS.md`.

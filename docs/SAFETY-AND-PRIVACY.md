@@ -1,6 +1,6 @@
 # Safety and privacy
 - `my-case/` and document files (pdf, images, docx) are in `.gitignore`. Never force-add them.
-- Case facts live only in `my-case/` on your computer — never in Claude's memory, other files, or online services (CLAUDE.md rule 10).
+- Case facts live only in `my-case/` on your computer — never in Claude's memory, other files, or online services (CLAUDE.md rule 10). Only exception: if you choose it, `/pr-drive` copies your case to a private folder in your own Google Drive (through the Google Drive connector).
 - ID numbers are masked to the last 4 digits in every file the AI writes.
 - Files you open in Claude are processed by Anthropic under your Claude account settings. Review your Claude privacy settings before adding real documents.
 - The AI never logs in to IRCC, never pays, never submits.

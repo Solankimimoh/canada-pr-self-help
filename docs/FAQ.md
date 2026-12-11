@@ -47,7 +47,7 @@ The helper will stop and suggest a licensed RCIC or lawyer. → [Choose a repres
 Start a new chat for each step, and use `/pr-next` (it's cheap) to see where you are. Full checks (`/pr-check`, `/pr-review`) use the most.
 
 **Can I keep my folder in Google Drive?**
-Yes. Move `my-case/` into your Google Drive for desktop folder. Keep it **private**: never share it as "anyone with the link".
+Yes, as an online copy. Connect Google Drive in Claude, then type `/pr-drive`. It copies your case to a private Drive folder; your computer folder stays the main copy. Keep it **private**: never share it as "anyone with the link".
 
 **The commands don't appear when I type `/`.**
 Make sure you opened **the helper's folder itself** in the Code tab, not the folder around it.

@@ -47,7 +47,7 @@ Seven AI helpers. Each one has one job:
 | Final Checker | Gives one clear verdict, with the safety rules first |
 
 **Is my information safe?**
-Your files stay in one folder on **your own computer** (`my-case/`). The helper never uploads it to GitHub or saves it anywhere else. Claude reads a file only when you ask it to check that file. → [Safety and privacy](docs/SAFETY-AND-PRIVACY.md)
+Your files stay in one folder on **your own computer** (`my-case/`). The helper never uploads it to GitHub or saves it anywhere else, except a private copy in your own Google Drive if you choose `/pr-drive`. Claude reads a file only when you ask it to check that file. → [Safety and privacy](docs/SAFETY-AND-PRIVACY.md)
 
 **What does it cost?**
 The helper is free. You need a paid **Claude** plan (Pro or higher) to use it. One full document check uses a fair share of your Claude usage, so start a new chat for each step.
