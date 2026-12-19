@@ -11,9 +11,10 @@ trap 'rm -rf "$SANDBOX_ROOT"' EXIT
 
 # Same settings a real user has: this project's settings and hooks only, no personal plugins or MCP servers.
 # Temp folders are untrusted, so settings.json "allow" rules are ignored: pass the same official-only web rules here.
+# The pack's own filing scripts are allowed too: a real person approves them, and nobody can click here.
 # The prompt goes in on stdin because --allowedTools takes a variable list.
 CLAUDE_ARGS=(-p --setting-sources project,local --strict-mcp-config --permission-mode acceptEdits
-  --allowedTools "WebFetch(domain:canada.ca),WebFetch(domain:*.canada.ca),WebFetch(domain:*.gc.ca),WebSearch,Read,Write,Edit,Glob,Grep,Task,Agent,Bash(cp:*),Bash(mv:*),Bash(ls:*),Bash(mkdir:*)")
+  --allowedTools "WebFetch(domain:canada.ca),WebFetch(domain:*.canada.ca),WebFetch(domain:*.gc.ca),WebSearch,Read,Write,Edit,Glob,Grep,Task,Agent,Bash(cp:*),Bash(mv:*),Bash(ls:*),Bash(mkdir:*),Bash(shasum:*),Bash(python3 *.claude/scripts/file_docs.py*),Bash(python3 *.claude/scripts/check_folder.py*)")
 
 ask() {  # ask <dir> <out.md> <label> [extra claude args...] — prompt on stdin; reply text → out.md, usage → usage.tsv
   local dir="$1" out="$2" label="$3"; shift 3

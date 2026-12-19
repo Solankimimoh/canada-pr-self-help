@@ -1,6 +1,10 @@
 # Profile (facts confirmed by the person only — mask ID numbers to last 4 digits)
 Write "—" for not asked yet, "not applicable" when it doesn't apply. Never guess.
 
+## Names (exactly as in each passport)
+- Main applicant — given name(s): Mei · family name: Chen
+- Spouse / common-law partner (if married or common-law) — given name(s): — · family name: —
+
 ## Part A — Official CRS calculator questions (same order and wording as the tool)
 Source: https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score.html
 Questions copied from the tool on: 2026-11-30 (re-check with /pr-weekly)

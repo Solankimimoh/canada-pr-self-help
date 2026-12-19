@@ -1,6 +1,7 @@
 # Your private case — NEVER commit
 /my-case/
 *.pdf
+!/tests/sample-case/00-inbox/northwind-letter.pdf
 *.jpg
 !/media/*.jpg
 *.jpeg
