@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """SessionStart hook: shows case status + reminders. Read-only, no network."""
-import os, re, datetime
+import os, re, datetime, sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))
+from check_folder import problems
 root = os.environ.get("CLAUDE_PROJECT_DIR", ".")
 status = os.path.join(root, "my-case", "01-case-file", "status.md")
 print("Canada PR Self-Help: follow CLAUDE.md. Always-shown notice on every reply.")
@@ -27,6 +29,9 @@ else:
                    and os.path.getmtime(os.path.join(d, f)) > since]
         if changed:
             print(f"Reminder: {len(changed)} file(s) changed since the last Google Drive copy. Suggest /pr-drive in one line.")
+    messy = problems(case)
+    if messy:
+        print(f"Reminder: {len(messy)} thing(s) in my-case/ do not follow docs/FILING-GUIDE.md ({'; '.join(messy[:3])}{' …' if len(messy) > 3 else ''}). Offer in one line to tidy up: show every move first, wait for a yes, move with file_docs.py, never delete.")
     prof = os.path.join(root, "my-case", "01-case-file", "profile.md")
     m = re.search(r"Main applicant — given name\(s\): ([^·\n]*?) ·", open(prof, encoding="utf-8").read()) if os.path.exists(prof) else None
     name = m.group(1).strip() if m and m.group(1).strip() not in ("", "—") else ""

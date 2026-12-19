@@ -22,7 +22,7 @@ Download it from claude.ai and sign in.
 
 ## Step 4: Open it in Claude
 1. In the Claude app, click the **Code** tab.
-2. Choose **the folder you unzipped** as your project folder.
+2. Choose **the folder you unzipped** as your project folder: the one with `CLAUDE.md` inside it, not the folder around it. In the wrong folder, the safety scripts don't run.
 3. If Claude asks whether you trust the folder, say yes. This lets the safety scripts run.
 
 ## Step 5: Say hello

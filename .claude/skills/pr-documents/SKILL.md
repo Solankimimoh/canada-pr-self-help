@@ -5,7 +5,7 @@ description: Full PR document preparation for the person's Express Entry path �
 # PR document preparation (Official-page finder)
 Everything comes from the official pages in `my-case/01-case-file/path-map.md`, applied to THIS person's facts. Every rule has a quote and link.
 
-**Start:** older folder without `01-case-file/drafts/`? Create it and move (mv) helper-written files (`*_draft.md`, tallies, notes) out of folders 02–10 into it; tell the person in one line. Then: if `documents.md` has rows, ask (AskUserQuestion): (a) Prepare my next documents (b) Update my list (new facts or ITA) (c) My plan and dates (d) I don't understand — explain please. No rows yet → do A, then offer B.
+**Start:** older folder without `01-case-file/drafts/`? Create it and move (mv) helper-written files (`*_draft.md`, tallies, notes) out of the document folders into it; tell the person in one line. Older layout (`02-identity-civil`…) or anything out of place → offer to tidy it (`docs/FILING-GUIDE.md`, section 7): show the moves, wait for a yes. Then: if `documents.md` has rows, ask (AskUserQuestion): (a) Prepare my next documents (b) Update my list (new facts or ITA) (c) My plan and dates (d) I don't understand — explain please. No rows yet → do A, then offer B.
 
 ## A. Build or update the list
 1. Read `profile.md` (path, marital status, spouse coming, children, jobs, countries lived, status in Canada). Missing a fact the list depends on? Ask it first (clickable choices).
@@ -33,6 +33,6 @@ If someone else issues it (employer letter, bank letter): offer a **request mess
 In `status.md`, add a short plan: each document's "start by" date, working back from known deadlines (60-day ITA window if invited, expiry dates, long waits). Warn about anything that expires before the expected submission date. Dates only from quotes or the person's documents.
 
 ## Always
-- Status changes go to `documents.md` and `status.md`. Checked sets can be joined via `/pr-check` into `10-upload-ready`.
+- Status changes go to `documents.md` and `status.md`. `/pr-check` makes the upload files in `03-upload-ready`.
 - After an ITA: ask the person to type the IRCC checklist; add every item missing here (`/pr-review` does the final match).
 - Next steps (max 3). Questions are clickable choices with "I don't understand — explain please".

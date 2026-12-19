@@ -46,6 +46,12 @@ The helper will stop and suggest a licensed RCIC or lawyer. → [Choose a repres
 **I hit my Claude usage limit.**
 Start a new chat for each step, and use `/pr-next` (it's cheap) to see where you are. Full checks (`/pr-check`, `/pr-review`) use the most.
 
+**Which files do I upload? Why is the same paper in two folders?**
+Upload only from `03-upload-ready`: it has one file for each upload box in your IRCC account. Your originals stay in `02-documents`. → [Folder guide](../templates/my-case/README.md)
+
+**How do I back up my folder?**
+Type `/pr-drive` for a private copy in your Google Drive, or copy the whole `my-case` folder to a USB key. Extra copies inside the folder are not a backup.
+
 **Can I keep my folder in Google Drive?**
 Yes, as an online copy. Connect Google Drive in Claude, then type `/pr-drive`. It copies your case to a private Drive folder; your computer folder stays the main copy. Keep it **private**: never share it as "anyone with the link".
 

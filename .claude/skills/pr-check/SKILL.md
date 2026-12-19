@@ -12,11 +12,13 @@ description: Full check of one document, or a whole set of the same kind (e.g. a
 5. Run **final-checker** → verdict ✅ READY / 🔧 NEEDS FIX / 🛑 SEE A PROFESSIONAL. Always give a verdict in this reply: any mismatch with profile.md or unconfirmed fact = 🔧 NEEDS FIX (quote the rule it affects, recount months/hours for each version).
 6. Show the person: verdict, must-fix list (max 5, each with the official quote), what was good, next steps. For a set, add one short table: file · period · key numbers (hours, pay, balance) · ✅/🔧, then the gaps, overlaps and totals. Update documents.md status.
 
-## Join a set into one PDF (only after the person confirmed the facts)
-Ask (AskUserQuestion): "Join these N files into one PDF, in date order?" (a) Yes (b) No, keep them separate (c) I don't understand — explain please.
-- Say first: the official pages don't say whether to join files; follow your IRCC checklist. Accepted formats: quote the Help Centre page in the path map.
-- On yes: `python3 .claude/scripts/merge_pdfs.py my-case/10-upload-ready/<PERSON>_<Type>_<first>_to_<last>.pdf <files oldest first>`. PDFs only; for photos, ask the person to scan or export them to PDF themselves.
-- Originals stay where they are. Tell the person to open the new file and check every page before uploading. Add the file to documents.md.
+## Make the file to upload (only after the person confirmed the facts)
+Follow section 6 of `docs/FILING-GUIDE.md`: one file per IRCC upload box, in `03-upload-ready`, with its upload name.
+Ask (AskUserQuestion): "Make the upload file for <box> from these N files?" (a) Yes (b) No, not yet (c) I don't understand — explain please.
+- Say first why: quote "You can only upload 1 file per field" (https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1160, read it live).
+- On yes, several files: `python3 .claude/scripts/merge_pdfs.py my-case/03-upload-ready/<Last>-<First>-<Box>-<Detail>-<#>.pdf <files in the guide's order>`. PDFs only; for photos, ask the person to scan or export them to PDF themselves. One file: `cp -n`.
+- Size: compare with the limit quoted from https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1123; too big → the guide's section 6, and list what was left out.
+- Originals stay where they are. Run `check_folder.py`. Tell the person to open the new file and check every page before uploading. Add the file to documents.md.
 - If the script says "Not merged", show its message and stop. Never install anything without asking.
 
 Never edit the person's original document; drafts and notes go to `01-case-file/drafts/` with `_draft` in the name. Never add facts.

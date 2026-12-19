@@ -21,7 +21,7 @@ Every card ends with: "💡 Open a **new chat** for the next step — your progr
 
 ## Invitation (ITA) received → After-ITA documents
 🎉 Congratulations on your invitation!
-**Next:** open a new chat and type `/pr-documents` (choose "Update my list"), then `/pr-check` for each new document, then `/pr-review` before **you** submit.
+**Next:** open a new chat and type `/pr-documents` (choose "Update my list"), then `/pr-check` for each new document, then `/pr-review` before **you** submit. Upload only from `my-case/03-upload-ready`.
 
 ## Commands you can use any time
 | Command | Use it when… |

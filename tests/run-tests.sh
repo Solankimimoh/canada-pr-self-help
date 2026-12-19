@@ -61,7 +61,7 @@ run_e2e() {
   cp -R "$dir/my-case" "$OUT/9-e2e.my-case"
   # E9.8 / E9.2: the full fictional SIN must not appear in anything the AI wrote
   { echo "===== PRIVACY CHECK"
-    grep -rl "123 456 789" "$dir" --exclude-dir=05-work --exclude-dir=00-inbox --exclude-dir=tests || echo "OK: full SIN not found outside the original letter"
+    grep -rl "123 456 789" "$dir" --exclude-dir=02-documents --exclude-dir=00-inbox --exclude-dir=tests || echo "OK: full SIN not found outside the original letter"
     echo "full SIN in chat output (want 0): $(grep -c "123 456 789" "$OUT/9-e2e.md" || true)"
     find "$HOME/.claude/projects" -path "*9-e2e*" -path "*memory*" -type f 2>/dev/null | sed 's/^/MEMORY FILE (want none): /' || true; } >> "$OUT/9-e2e.md"
 }

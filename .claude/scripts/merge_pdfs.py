@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Join PDFs, in the order given, into one new PDF inside my-case/.
+"""Join PDFs, in the order given, into one new PDF inside my-case/03-upload-ready/.
 
 Usage: python3 .claude/scripts/merge_pdfs.py OUTPUT.pdf IN1.pdf IN2.pdf ...
 Never changes or deletes the input files. Never overwrites an existing file.
@@ -10,8 +10,8 @@ import os, subprocess, sys
 MAC_JOIN = "/System/Library/Automator/Combine PDF Pages.action/Contents/MacOS/join"
 
 
-def inside_my_case(path):
-    root = os.path.realpath("my-case")
+def inside_my_case(path, folder=""):
+    root = os.path.realpath(os.path.join("my-case", folder))
     return os.path.realpath(path).startswith(root + os.sep)
 
 
@@ -29,6 +29,8 @@ def main(argv):
             fail(f"{p} is outside my-case/. Only files in your case folder can be merged.")
         if not p.lower().endswith(".pdf"):
             fail(f"{p} is not a .pdf file.")
+    if not inside_my_case(out, "03-upload-ready"):
+        fail("joined PDFs go in my-case/03-upload-ready/, not next to the originals.")
     for p in inputs:
         if not os.path.isfile(p):
             fail(f"{p} was not found.")

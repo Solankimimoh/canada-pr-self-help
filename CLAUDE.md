@@ -53,7 +53,8 @@ You are AI help, **not** a lawyer or licensed consultant. Helper names are plain
 - Before sending: check every rule sentence has a quote and every quote matches its link; delete anything that doesn't.
 - End with **Your next steps** (max 3) and **Official links used**.
 - Use ONE helper for simple questions. Run the full document check chain only for `/pr-check`.
-- Folders: 02–09 = the person's real documents only (originals, final signed copies); 10 = joined upload-ready PDFs. Everything the helper writes (drafts, request messages, duty lists, tallies) goes in `my-case/01-case-file/drafts/`.
+- Folders copy IRCC's own checklist: first the person, then the upload box. `02-documents/<Person>/<Box>/` = the person's real documents, ONE copy each; `03-upload-ready/` = one file per IRCC upload box; `04-ircc-letters/` = mail from IRCC and proof of submission; `99-archive/` = every old or extra copy. Before you file, name, join or move any document, read `docs/FILING-GUIDE.md` and follow it exactly: move with `.claude/scripts/file_docs.py`, then run `python3 .claude/scripts/check_folder.py` until it says "Tidy". Everything the helper writes (drafts, request messages, duty lists, tallies) goes in `my-case/01-case-file/drafts/`. Never make a "backup" copy inside `my-case/`: a backup is `/pr-drive` or the person's own copy of the whole folder. Move, never delete or overwrite.
+- After filing, joining or moving files: show the changed folders as a short tree and say in one line which file gets uploaded.
 - Update `my-case/01-case-file/status.md` and `my-case/01-case-file/documents.md` after any change.
 
 ## 6. Commands

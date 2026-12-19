@@ -75,7 +75,7 @@ About 10 minutes, no coding. Same steps as the [quick start video](media/quick-s
 1. **Install the app:** get the **Claude desktop app** and sign in with a Pro (or higher) plan.
 2. **Check Python:** on a Mac, open Terminal and type `python3 --version`. On Windows, install Python and tick **"Add python.exe to PATH"**.
 3. **Download the helper:** on this page, click the green **Code** button, then **Download ZIP**. Unzip it.
-4. **Open it in Claude:** open the **Code** tab, choose the unzipped folder, and say yes when it asks to trust the folder.
+4. **Open it in Claude:** open the **Code** tab, choose the unzipped folder (the one with `CLAUDE.md` inside it), and say yes when it asks to trust the folder.
 5. **Say hi:** type **`/pr-start`** and press Enter. Then follow the questions, and click **"I don't understand — explain please"** whenever you need it.
 
 Need more detail? → [Getting started](docs/getting-started.md)

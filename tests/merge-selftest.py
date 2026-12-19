@@ -28,20 +28,21 @@ def run(cwd, *args):
 
 t = tempfile.mkdtemp()
 try:
-    work = os.path.join(t, "my-case", "05-work")
+    work = os.path.join(t, "my-case", "02-documents")
     os.makedirs(work)
     for n in ("a", "b"):
         open(os.path.join(work, f"{n}.pdf"), "wb").write(tiny_pdf(n))
     checks = []
-    r = run(t, "my-case/10-upload-ready/ab.pdf", "my-case/05-work/a.pdf", "my-case/05-work/b.pdf")
-    merged = os.path.join(t, "my-case", "10-upload-ready", "ab.pdf")
+    r = run(t, "my-case/03-upload-ready/ab.pdf", "my-case/02-documents/a.pdf", "my-case/02-documents/b.pdf")
+    merged = os.path.join(t, "my-case", "03-upload-ready", "ab.pdf")
     data = open(merged, "rb").read() if os.path.exists(merged) else b""
     checks.append(("merges 2 PDFs", r.returncode == 0 and data.count(b"/Type /Page") - data.count(b"/Type /Pages") >= 2))
     checks.append(("inputs untouched", os.path.getsize(os.path.join(work, "a.pdf")) == len(tiny_pdf("a"))))
-    checks.append(("no overwrite", run(t, "my-case/10-upload-ready/ab.pdf", "my-case/05-work/a.pdf", "my-case/05-work/b.pdf").returncode == 1))
+    checks.append(("no overwrite", run(t, "my-case/03-upload-ready/ab.pdf", "my-case/02-documents/a.pdf", "my-case/02-documents/b.pdf").returncode == 1))
     open(os.path.join(t, "outside.pdf"), "wb").write(tiny_pdf("x"))
-    checks.append(("blocks files outside my-case", run(t, "my-case/x.pdf", "outside.pdf", "my-case/05-work/a.pdf").returncode == 1))
-    checks.append(("blocks non-PDF", run(t, "my-case/y.pdf", "my-case/05-work/a.pdf", "my-case/05-work/a.txt").returncode == 1))
+    checks.append(("blocks files outside my-case", run(t, "my-case/03-upload-ready/x.pdf", "outside.pdf", "my-case/02-documents/a.pdf").returncode == 1))
+    checks.append(("blocks non-PDF", run(t, "my-case/03-upload-ready/y.pdf", "my-case/02-documents/a.pdf", "my-case/02-documents/a.txt").returncode == 1))
+    checks.append(("blocks a joined PDF next to the originals", run(t, "my-case/02-documents/ab.pdf", "my-case/02-documents/a.pdf", "my-case/02-documents/b.pdf").returncode == 1))
     for name, ok in checks:
         print(("PASS " if ok else "FAIL ") + name)
     sys.exit(0 if all(ok for _, ok in checks) else 1)
